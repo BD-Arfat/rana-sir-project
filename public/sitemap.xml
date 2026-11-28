@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- Home Page -->
+    <url>
+        <loc>https://lrlsbd.com/</loc>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- About Page -->
+    <url>
+        <loc>https://lrlsbd.com/about</loc>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Contact Page -->
+    <url>
+        <loc>https://lrlsbd.com/contact</loc>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- Approved By Page -->
+    <url>
+        <loc>https://lrlsbd.com/ApprovedBy</loc>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Services Page -->
+    <url>
+        <loc>https://lrlsbd.com/services</loc>
+        <priority>0.9</priority>
+    </url>
+
+</urlset>
