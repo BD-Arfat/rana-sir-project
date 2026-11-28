@@ -10,7 +10,7 @@ import {
     HiOutlineShieldCheck,
 } from 'react-icons/hi2';
 
-import logo from '../../../assets/logo.png';
+import logo from '../../../assets/logo3.png';
 
 const Footer = () => {
 
@@ -86,7 +86,7 @@ const Footer = () => {
                             <img
                                 src={logo}
                                 alt="Lifting & Safety Solutions"
-                                className="h-14 w-auto max-w-[230px] object-contain brightness-0 invert"
+                                className="h-10 w-auto max-w-[190px] object-contain sm:h-12 sm:max-w-[230px] lg:h-14 lg:max-w-[270px]"
                             />
 
                         </Link>

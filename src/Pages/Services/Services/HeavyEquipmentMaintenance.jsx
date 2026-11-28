@@ -66,7 +66,7 @@ const HeavyEquipmentMaintenance = () => {
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.7 }}
-                        className="overflow-hidden rounded-xl bg-[#F7F9F3]"
+                        className="overflow-hidden rounded-xl "
                     >
                         <img
                             src={maintenanceImage}

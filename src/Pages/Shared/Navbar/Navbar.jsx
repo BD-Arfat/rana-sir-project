@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { NavLink } from 'react-router-dom';
 import { HiMenuAlt3, HiX, HiArrowRight } from 'react-icons/hi';
 import { motion, AnimatePresence } from 'motion/react';
-import logo from '../../../assets/logo.png';
+import logo from '../../../assets/logo3.png';
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -33,8 +33,8 @@ const Navbar = () => {
     return (
         <header
             className={`fixed top-0 left-0 z-50 w-full transition-all duration-500 ${isScrolled
-                    ? 'bg-[#1B2B27] shadow-lg shadow-black/20'
-                    : 'bg-transparent'
+                ? 'bg-[#1B2B27] shadow-lg shadow-black/20'
+                : 'bg-transparent'
                 }`}
         >
             <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 lg:px-8">
@@ -48,7 +48,7 @@ const Navbar = () => {
                     <img
                         src={logo}
                         alt="Lifting & Safety Solutions"
-                        className="h-10 w-auto max-w-[190px] object-contain brightness-0 invert sm:h-12 sm:max-w-[230px] lg:h-14 lg:max-w-[270px]"
+                        className="h-10 w-auto max-w-[190px] object-contain sm:h-12 sm:max-w-[230px] lg:h-14 lg:max-w-[270px]"
                     />
                 </NavLink>
 

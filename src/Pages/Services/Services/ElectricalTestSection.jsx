@@ -46,7 +46,7 @@ const ElectricalTestSection = () => {
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.7 }}
-                        className="overflow-hidden rounded-2xl bg-white"
+                        className="overflow-hidden rounded-2xl "
                     >
                         <img
                             src={image}

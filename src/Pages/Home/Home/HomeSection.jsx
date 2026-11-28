@@ -4,7 +4,7 @@ import { HiArrowUpRight } from 'react-icons/hi2';
 import { FaWhatsapp } from 'react-icons/fa';
 import { MdEmail } from 'react-icons/md';
 import { TypeAnimation } from 'react-type-animation';
-import bannerVideo from '../../../video/video-1.mp4';
+import bannerVideo from '../../../assets/homevideo.mp4';
 
 const HomeSection = () => {
 

@@ -89,7 +89,7 @@ const TrainingProgram = () => {
                             </span>
 
                             <h2 className="text-4xl sm:text-5xl font-bold text-[#1B2B27] leading-tight">
-                                IISPL
+                                LRLS
                                 <span className="text-[#789B38]"> Training Program.</span>
                             </h2>
 
