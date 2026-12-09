@@ -10,7 +10,7 @@ import {
     HiOutlineShieldCheck,
 } from 'react-icons/hi2';
 
-import logo from '../../../assets/logo3.png';
+import logo from '../../../assets/logo2.png';
 
 const Footer = () => {
 

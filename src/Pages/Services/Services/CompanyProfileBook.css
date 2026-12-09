@@ -1,0 +1,300 @@
+.lrls-profile-section {
+  width: 100%;
+  padding: 55px 20px;
+  background: #f7f9f3;
+  overflow: hidden;
+}
+
+.lrls-profile-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 35px;
+}
+
+.lrls-profile-heading span {
+  color: #789b38;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.lrls-profile-heading h2 {
+  color: #1b2b27;
+  font-size: clamp(28px, 3vw, 38px);
+  margin: 10px 0;
+}
+
+.lrls-profile-heading p {
+  color: #68736d;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Viewer */
+.lrls-profile-viewer {
+  position: relative;
+  width: 100%;
+  max-width: 1220px;
+  min-height: 620px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Book stage */
+.lrls-flipbook-stage {
+  width: 680px;
+  height: 500px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+  margin: 0 auto;
+
+  transition: transform 0.35s ease;
+}
+
+/*
+  Flipbook is 680px wide (340px per page).
+  When a single cover is displayed in the right slot,
+  compensate by half a page width.
+*/
+.lrls-flipbook-stage.lrls-cover-first {
+  transform: translateX(-170px);
+}
+
+/* Interior two-page spread */
+.lrls-flipbook-stage.lrls-spread-page {
+  transform: translateX(0);
+}
+
+/* Final single page */
+.lrls-flipbook-stage.lrls-cover-last {
+  transform: translateX(170px);
+}
+
+.lrls-animated-book {
+  margin: 0 auto !important;
+}
+
+.lrls-book-page {
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  overflow: hidden;
+}
+
+.lrls-book-page img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Download */
+.lrls-download-btn {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 13px 20px;
+  border-radius: 5px;
+
+  background: #1b2b27;
+  color: #c5f36b;
+
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition: 0.25s ease;
+}
+
+.lrls-download-btn svg {
+  font-size: 18px;
+}
+
+.lrls-download-btn:hover {
+  background: #c5f36b;
+  color: #1b2b27;
+}
+
+/* Controls */
+.lrls-book-controls {
+  position: absolute;
+  left: 50%;
+  bottom: 5px;
+  transform: translateX(-50%);
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 9px 16px;
+  border-radius: 8px;
+
+  background: #fff;
+  box-shadow: 0 4px 18px rgba(27, 43, 39, 0.12);
+
+  z-index: 20;
+}
+
+.lrls-book-controls button {
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 5px;
+  background: transparent;
+
+  color: #1b2b27;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.lrls-book-controls button:hover:not(:disabled) {
+  background: #c5f36b;
+}
+
+.lrls-book-controls button:disabled {
+  color: #c4c9c5;
+  cursor: not-allowed;
+}
+
+.lrls-page-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 55px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1b2b27;
+}
+
+.lrls-controls-divider {
+  width: 1px;
+  height: 22px;
+  background: #e5e9e3;
+}
+
+/* Fullscreen */
+.lrls-profile-viewer:fullscreen {
+  max-width: none;
+  min-height: 100vh;
+  background: #f7f9f3;
+}
+
+.lrls-profile-viewer:fullscreen .lrls-download-btn {
+  right: 35px;
+}
+
+.lrls-profile-viewer:fullscreen .lrls-book-controls {
+  bottom: 30px;
+}
+
+/* Tablet */
+@media (max-width: 1100px) {
+  .lrls-download-btn {
+    right: 5px;
+    padding: 11px 14px;
+    font-size: 12px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .lrls-profile-viewer {
+    min-height: 650px;
+    flex-direction: column;
+  }
+
+  .lrls-flipbook-stage {
+    transform: scale(0.8) !important;
+    transform-origin: center center;
+  }
+
+  .lrls-download-btn {
+    top: auto;
+    right: auto;
+    bottom: 65px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .lrls-book-controls {
+    bottom: 5px;
+  }
+}
+
+
+/* =================================
+   MOBILE - ACTUAL BOOK RESIZE
+   Desktop remains unchanged
+================================= */
+
+@media (max-width: 600px) {
+  .lrls-profile-viewer {
+    min-height: 430px;
+    overflow: hidden;
+  }
+
+  .lrls-book-container {
+    width: 100%;
+    height: 310px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    overflow: hidden;
+  }
+
+  .lrls-flipbook-stage {
+    width: 340px;
+    height: 480px;
+    flex-shrink: 0;
+    transform: scale(0.62) !important;
+    transform-origin: top center;
+    margin: 0 auto;
+  }
+
+  .lrls-flipbook-stage.lrls-cover-first,
+  .lrls-flipbook-stage.lrls-cover-last,
+  .lrls-flipbook-stage.lrls-spread-page,
+  .lrls-flipbook-stage.lrls-mobile-book {
+    transform: scale(0.62) !important;
+  }
+
+  .lrls-profile-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 5px;
+  }
+
+  .lrls-download-btn {
+    position: static;
+    transform: none;
+  }
+
+  .lrls-book-controls {
+    position: static;
+    transform: none;
+  }
+}

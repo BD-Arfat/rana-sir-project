@@ -13,6 +13,7 @@ import FFALSFSection from './FFALSFSection';
 import RiggerTraining from './RiggerTraining';
 import LSASection from './LSASection';
 import TrainingProgram from './TrainingProgram';
+import CompanyProfileBook from './CompanyProfileBook';
 
 const Services = () => {
 
@@ -41,6 +42,7 @@ const Services = () => {
         <div>
             <ServicesHero />
             <OurServices />
+            <CompanyProfileBook/>
             <VisualInspectionLoadTest />
             <NDTTest />
             <PressureTest />

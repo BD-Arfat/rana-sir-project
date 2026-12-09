@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { NavLink } from 'react-router-dom';
 import { HiMenuAlt3, HiX, HiArrowRight } from 'react-icons/hi';
 import { motion, AnimatePresence } from 'motion/react';
-import logo from '../../../assets/logo3.png';
+import logo from '../../../assets/logo2.png';
 
 const Navbar = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -48,7 +48,7 @@ const Navbar = () => {
                     <img
                         src={logo}
                         alt="Lifting & Safety Solutions"
-                        className="h-10 w-auto max-w-[190px] object-contain sm:h-12 sm:max-w-[230px] lg:h-14 lg:max-w-[270px]"
+                        className="h-7 w-auto max-w-[190px] object-contain sm:h-12 sm:max-w-[230px] lg:h-14 lg:max-w-[270px]"
                     />
                 </NavLink>
 
