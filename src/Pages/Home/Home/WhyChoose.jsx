@@ -9,6 +9,7 @@ import {
     FaCheckCircle,
     FaHeadset,
 } from 'react-icons/fa';
+import image from '../../../assets/homepageimage2.jpeg'
 
 const WhyChoose = () => {
 
@@ -38,7 +39,7 @@ const WhyChoose = () => {
             id: '04',
             title: 'Reliable Solutions',
             description:
-                'Our focus is on dependable lifting and industrial safety solutions for your operations.',
+                'Our focus is on dependable lifting and industrial and Marin safety solutions for your operations.',
             icon: <FaTools />,
         },
         {
@@ -87,7 +88,7 @@ const WhyChoose = () => {
 
                     <p className="mt-5 text-sm leading-7 text-[#1B2B27]/65 md:text-base">
                         We believe that safety, quality and reliability are
-                        essential for every successful industrial operation.
+                        essential for every successful industrial and Marin operation.
                         Our goal is to support your business with dependable
                         solutions and dedicated service.
                     </p>
@@ -109,27 +110,10 @@ const WhyChoose = () => {
                         <div className="overflow-hidden rounded-2xl border-8 border-[#F7F9F3] shadow-lg">
 
                             <img
-                                src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?q=85&w=1200"
-                                alt="Industrial engineering and safety"
+                                src={image}
+                                alt="Industrial and Marin engineering and safety"
                                 className="h-[420px] w-full object-cover transition-transform duration-700 hover:scale-105 md:h-[540px]"
                             />
-
-                        </div>
-
-                        {/* Floating Card */}
-                        <div className="absolute -bottom-6 -right-2 rounded-xl bg-[#1B2B27] p-5 shadow-xl md:-right-5 md:p-7">
-
-                            <p className="text-sm text-white/60">
-                                Our Promise
-                            </p>
-
-                            <h3 className="mt-2 text-xl font-extrabold text-[#C5F36B] md:text-2xl">
-                                Quality & Safety
-                            </h3>
-
-                            <p className="mt-1 text-xs text-white/70">
-                                In Every Operation
-                            </p>
 
                         </div>
 

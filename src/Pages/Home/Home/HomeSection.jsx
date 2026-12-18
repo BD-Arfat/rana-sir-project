@@ -69,11 +69,11 @@ I would like to know more about your services.`;
 
                         <TypeAnimation
                             sequence={[
-                                'Welcome To LIFTING & SAFETY SOLUTIONS',
+                                'Welcome To LR LIFTING & SAFETY SOLUTIONS',
                                 1500,
                                 'Your Safety, Our Priority',
                                 1500,
-                                'Industrial Safety Experts',
+                                'Industrial & Marin Safety Experts',
                                 1500,
                                 'Reliable LIFTING & SAFETY SOLUTIONS',
                                 1500

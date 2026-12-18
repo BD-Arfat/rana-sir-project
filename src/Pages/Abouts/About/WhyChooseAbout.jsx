@@ -15,7 +15,7 @@ const WhyChooseAbout = () => {
         {
             number: '01',
             title: 'Safety First',
-            description: 'Safety remains our priority in every industrial solution.',
+            description: 'Safety remains our priority in every industrial and Marin solution.',
             icon: <FaShieldAlt />,
         },
         {
@@ -33,7 +33,7 @@ const WhyChooseAbout = () => {
         {
             number: '04',
             title: 'Reliable Solutions',
-            description: 'We aim to deliver reliable solutions for industrial needs.',
+            description: 'We aim to deliver reliable solutions for industrial and Marin needs.',
             icon: <FaTools />,
         },
         {
@@ -67,7 +67,7 @@ const WhyChooseAbout = () => {
                         <div className="relative rounded-2xl overflow-hidden">
                             <img
                                 src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?q=90&w=1200"
-                                alt="LiftGuard Industrial Solutions"
+                                alt="LiftGuard Industrial and Marin Solutions"
                                 className="w-full h-[400px] sm:h-[520px] object-cover hover:scale-105 transition-transform duration-700"
                             />
 
@@ -85,7 +85,7 @@ const WhyChooseAbout = () => {
                             </h3>
 
                             <p className="text-white/60 text-sm mt-2 leading-6">
-                                Focused on dependable industrial solutions.
+                                Focused on dependable industrial and Marin solutions.
                             </p>
                         </div>
 
@@ -119,7 +119,7 @@ const WhyChooseAbout = () => {
 
                             <p className="text-gray-500 leading-7 mt-5">
                                 We are committed to providing dependable
-                                industrial safety and lifting solutions
+                                industrial and Marin safety and lifting solutions
                                 with a focus on quality, reliability and
                                 customer satisfaction.
                             </p>

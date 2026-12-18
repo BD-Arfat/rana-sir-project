@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { HiArrowUpRight } from 'react-icons/hi2';
 import { FaCheckCircle, FaShieldAlt, FaAward, FaTools, FaUsers } from 'react-icons/fa';
+import imageOne from '../../../assets/homepageimage.jpeg'
 
 const OurStory = () => {
 
@@ -56,7 +57,7 @@ const OurStory = () => {
                     <h2 className="text-3xl font-extrabold leading-tight text-[#1B2B27] md:text-5xl">
                         Our Story & Commitment
                         <span className="block text-[#1B2B27]/50">
-                            To Industrial Safety.
+                            To Industrial and Marin Safety.
                         </span>
                     </h2>
 
@@ -80,60 +81,14 @@ const OurStory = () => {
                         <div className="relative overflow-hidden rounded-3xl border-8 border-white shadow-2xl">
 
                             <img
-                                src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=85&w=1200"
-                                alt="LiftGuard industrial safety and engineering"
+                                src={imageOne}
+                                alt="LiftGuard industrial and Marin safety and engineering"
                                 className="h-[400px] w-full object-cover transition-transform duration-700 hover:scale-105 md:h-[560px]"
                             />
 
                             {/* Image Overlay */}
                             <div className="absolute inset-0 bg-gradient-to-t from-[#1B2B27]/80 via-transparent to-transparent" />
-
-                            {/* Image Content */}
-                            <div className="absolute bottom-8 left-8 right-8">
-
-                                <div className="mb-3 flex items-center gap-2">
-                                    <span className="h-2 w-2 rounded-full bg-[#C5F36B]" />
-                                    <span className="text-xs font-bold uppercase tracking-[3px] text-[#C5F36B]">
-
-                                        LIFTING & SAFETY SOLUTIONS
-                                    </span>
-                                </div>
-
-                                <h3 className="text-3xl font-extrabold leading-tight text-white md:text-4xl">
-                                    Your Safety.
-                                    <br />
-                                    Our Responsibility.
-                                </h3>
-
-                            </div>
                         </div>
-
-                        {/* Floating Card */}
-                        <motion.div
-                            initial={{ opacity: 0, y: 30 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ duration: 0.8, delay: 0.3 }}
-                            className="absolute -bottom-7 -right-2 rounded-2xl border border-[#C5F36B]/30 bg-[#1B2B27] p-5 shadow-2xl md:-right-7 md:p-7"
-                        >
-                            <div className="flex items-center gap-4">
-
-                                <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#C5F36B] text-xl text-[#1B2B27]">
-                                    <FaShieldAlt />
-                                </div>
-
-                                <div>
-                                    <p className="text-xs font-medium text-white/60">
-                                        Our Core Priority
-                                    </p>
-
-                                    <h3 className="mt-1 text-lg font-extrabold text-[#C5F36B]">
-                                        Safety & Quality
-                                    </h3>
-                                </div>
-
-                            </div>
-                        </motion.div>
 
                         {/* Decorative Shape */}
                         <div className="absolute -left-5 -top-5 -z-0 h-24 w-24 rounded-full border-2 border-[#C5F36B]" />
@@ -165,7 +120,7 @@ const OurStory = () => {
                             Building a Safer
 
                             <span className="mt-2 block text-[#789B38]">
-                                Industrial Future.
+                                Industrial and Marin Future.
                             </span>
                         </h2>
 

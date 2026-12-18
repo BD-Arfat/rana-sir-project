@@ -135,7 +135,7 @@ export default function CompanyProfileBook() {
                     </h2>
 
                     <p className="text-gray-600 text-base leading-7 max-w-2xl mx-auto mt-5">
-                       Your trusted partner for innovative safety solutions in lifting gear and heavy equipment. We prioritize accident prevention and workplace safety, offering reliable services to secure industrial operations.
+                       Your trusted partner for innovative safety solutions in lifting gear and heavy equipment. We prioritize accident prevention and workplace safety, offering reliable services to secure industrial and Marin operations.
                     </p>
                 </motion.div>
 

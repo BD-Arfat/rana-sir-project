@@ -22,7 +22,7 @@ const WhoWeAre = () => {
                         <div className="relative overflow-hidden rounded-2xl">
                             <img
                                 src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=90&w=1200"
-                                alt="Industrial Safety and Equipment"
+                                alt="Industrial and Marin Safety and Equipment"
                                 className="w-full h-[350px] sm:h-[450px] object-cover hover:scale-105 transition-transform duration-700"
                             />
 
@@ -40,7 +40,7 @@ const WhoWeAre = () => {
                             </h3>
 
                             <p className="text-white/60 text-sm mt-2 leading-6">
-                                Committed to safer industrial environments.
+                                Committed to safer industrial and Marin environments.
                             </p>
                         </div>
 
@@ -68,13 +68,13 @@ const WhoWeAre = () => {
                         {/* Heading */}
                         <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-[#1B2B27] leading-tight">
                             Your Trusted Partner in
-                            <span className="text-[#789B38]"> Industrial Safety.</span>
+                            <span className="text-[#789B38]"> Industrial and Marin Safety.</span>
                         </h2>
 
                         {/* Description */}
                         <p className="text-gray-600 leading-8 mt-6">
                             Hello LIFTING & SAFETY SOLUTIONS is dedicated to providing reliable
-                            lifting equipment and industrial safety solutions.
+                            lifting equipment and industrial and Marin safety solutions.
                             We focus on helping businesses maintain safer and
                             more efficient working environments.
                         </p>
@@ -83,7 +83,7 @@ const WhoWeAre = () => {
                             Our approach is built around quality, reliability
                             and customer satisfaction. We aim to understand
                             every client's requirements and provide suitable
-                            solutions for their industrial needs.
+                            solutions for their industrial and Marin needs.
                         </p>
 
                         {/* Features */}

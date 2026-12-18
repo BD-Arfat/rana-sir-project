@@ -17,12 +17,12 @@ const OurService = () => {
             id: '01',
             title: 'Lifting Equipment',
             description:
-                'Reliable lifting equipment solutions designed to support safe and efficient industrial lifting operations.',
+                'Reliable lifting equipment solutions designed to support safe and efficient industrial and Marin lifting operations.',
             icon: <FaTruckLoading />,
         },
         {
             id: '02',
-            title: 'Industrial Safety',
+            title: 'Industrial and Marin Safety',
             description:
                 'Safety-focused solutions that help businesses maintain secure and responsible working environments.',
             icon: <FaShieldAlt />,
@@ -38,14 +38,14 @@ const OurService = () => {
             id: '04',
             title: 'Maintenance & Support',
             description:
-                'Professional maintenance support to help keep industrial equipment reliable and operational.',
+                'Professional maintenance support to help keep industrial and Marin equipment reliable and operational.',
             icon: <FaTools />,
         },
         {
             id: '05',
             title: 'Heavy Equipment Solutions',
             description:
-                'Dependable solutions for heavy equipment requirements across different industrial operations.',
+                'Dependable solutions for heavy equipment requirements across different industrial and Marin operations.',
             icon: <FaIndustry />,
         },
         {
@@ -81,12 +81,12 @@ const OurService = () => {
                     <h2 className="text-3xl font-extrabold leading-tight text-[#1B2B27] md:text-5xl">
                         What We Do for
                         <span className="block text-[#789B38]">
-                            Industrial Safety.
+                            Industrial and Marin Safety.
                         </span>
                     </h2>
 
                     <p className="mt-5 text-sm leading-7 text-[#1B2B27]/65 md:text-base">
-                        We provide reliable lifting equipment and industrial safety
+                        We provide reliable lifting equipment and industrial and Marin safety
                         solutions to help businesses maintain safer and more
                         efficient working environments.
                     </p>
@@ -169,7 +169,7 @@ const OurService = () => {
                         </h3>
 
                         <p className="mt-3 text-sm leading-7 text-white/65">
-                            Get in touch with our team to discuss your industrial requirements.
+                            Get in touch with our team to discuss your industrial and Marin requirements.
                         </p>
                     </div>
 

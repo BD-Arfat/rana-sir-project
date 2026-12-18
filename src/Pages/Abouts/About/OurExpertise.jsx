@@ -16,12 +16,12 @@ const OurExpertise = () => {
             number: '01',
             title: 'Lifting Equipment',
             description:
-                'Reliable lifting equipment solutions designed to support industrial lifting operations.',
+                'Reliable lifting equipment solutions designed to support industrial and Marin lifting operations.',
             icon: <FaTruckLoading />,
         },
         {
             number: '02',
-            title: 'Industrial Safety',
+            title: 'Industrial and Marin Safety',
             description:
                 'Safety-focused solutions to help businesses maintain safer working environments.',
             icon: <FaShieldAlt />,
@@ -37,21 +37,21 @@ const OurExpertise = () => {
             number: '04',
             title: 'Maintenance & Support',
             description:
-                'Dependable maintenance and support solutions for industrial equipment.',
+                'Dependable maintenance and support solutions for industrial and Marin equipment.',
             icon: <FaTools />,
         },
         {
             number: '05',
             title: 'Heavy Equipment Solutions',
             description:
-                'Industrial equipment solutions to support demanding workplace requirements.',
+                'Industrial and Marin equipment solutions to support demanding workplace requirements.',
             icon: <FaIndustry />,
         },
         {
             number: '06',
             title: 'Safety Consultation',
             description:
-                'Professional guidance to help businesses make informed industrial safety decisions.',
+                'Professional guidance to help businesses make informed industrial and Marin safety decisions.',
             icon: <FaHardHat />,
         },
     ];
@@ -84,7 +84,7 @@ const OurExpertise = () => {
                     </h2>
 
                     <p className="text-gray-500 leading-7 mt-5">
-                        Explore our range of industrial lifting and safety
+                        Explore our range of industrial and Marin lifting and safety
                         solutions designed to support your business needs.
                     </p>
                 </motion.div>

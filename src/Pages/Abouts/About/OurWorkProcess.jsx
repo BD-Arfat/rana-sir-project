@@ -14,7 +14,7 @@ const OurWorkProcess = () => {
             number: '01',
             title: 'Understanding Requirements',
             description:
-                'We listen to our clients and understand their specific industrial requirements and project goals.',
+                'We listen to our clients and understand their specific industrial and Marin requirements and project goals.',
             icon: <FaClipboardList />,
         },
         {
@@ -28,7 +28,7 @@ const OurWorkProcess = () => {
             number: '03',
             title: 'Delivering Solutions',
             description:
-                'We focus on delivering reliable lifting and industrial safety solutions with quality in mind.',
+                'We focus on delivering reliable lifting and industrial and Marin safety solutions with quality in mind.',
             icon: <FaTruckLoading />,
         },
         {
@@ -141,7 +141,7 @@ const OurWorkProcess = () => {
                         </h3>
 
                         <p className="text-white/60 mt-3 leading-7">
-                            Let's discuss your industrial safety and lifting requirements.
+                            Let's discuss your industrial and Marin safety and lifting requirements.
                         </p>
                     </div>
 

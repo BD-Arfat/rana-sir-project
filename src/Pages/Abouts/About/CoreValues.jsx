@@ -15,7 +15,7 @@ const CoreValues = () => {
         {
             number: '01',
             title: 'Safety First',
-            description: 'We prioritize safety in every solution to support safer industrial working environments.',
+            description: 'We prioritize safety in every solution to support safer industrial and Marin working environments.',
             icon: <FaShieldAlt />,
         },
         {
@@ -79,7 +79,7 @@ const CoreValues = () => {
 
                     <p className="text-gray-500 leading-7 mt-5">
                         The principles that guide our work, shape our decisions
-                        and define our commitment to industrial safety.
+                        and define our commitment to industrial and Marin safety.
                     </p>
                 </motion.div>
 

@@ -8,14 +8,14 @@ const MissionVision = () => {
             number: '01',
             title: 'Our Mission',
             description:
-                'To provide reliable lifting and industrial safety solutions that help businesses maintain safer working environments. We are committed to quality, reliability and customer satisfaction.',
+                'To provide reliable lifting and industrial and Marin safety solutions that help businesses maintain safer working environments. We are committed to quality, reliability and customer satisfaction.',
             icon: <FaBullseye />,
         },
         {
             number: '02',
             title: 'Our Vision',
             description:
-                'To become a trusted name in industrial safety through quality, reliability and professional service while contributing to a safer and more efficient industrial future.',
+                'To become a trusted name in industrial and Marin safety through quality, reliability and professional service while contributing to a safer and more efficient industrial future.',
             icon: <FaEye />,
         },
     ];
@@ -47,7 +47,7 @@ const MissionVision = () => {
 
                     <p className="text-gray-500 leading-7 mt-5">
                         Our mission and vision guide everything we do
-                        to create a safer industrial future.
+                        to create a safer industrial and Marin future.
                     </p>
                 </motion.div>
 
