@@ -8,6 +8,7 @@ import {
     FaHandshake,
     FaHeadset,
 } from 'react-icons/fa';
+import image from '../../../assets/aboutpage2.png'
 
 const WhyChooseAbout = () => {
 
@@ -66,27 +67,12 @@ const WhyChooseAbout = () => {
                     >
                         <div className="relative rounded-2xl overflow-hidden">
                             <img
-                                src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?q=90&w=1200"
+                                src={image}
                                 alt="LiftGuard Industrial and Marin Solutions"
                                 className="w-full h-[400px] sm:h-[520px] object-cover hover:scale-105 transition-transform duration-700"
                             />
 
                             <div className="absolute inset-0 bg-[#1B2B27]/10"></div>
-                        </div>
-
-                        {/* Floating Card */}
-                        <div className="absolute -bottom-6 -right-2 sm:-right-6 bg-[#1B2B27] p-6 rounded-xl shadow-xl max-w-[230px]">
-                            <div className="w-12 h-12 bg-[#C5F36B] rounded-lg flex items-center justify-center mb-4">
-                                <FaShieldAlt className="text-2xl text-[#1B2B27]" />
-                            </div>
-
-                            <h3 className="text-white text-xl font-bold">
-                                Quality & Safety
-                            </h3>
-
-                            <p className="text-white/60 text-sm mt-2 leading-6">
-                                Focused on dependable industrial and Marin solutions.
-                            </p>
                         </div>
 
                         {/* Decoration */}

@@ -6,16 +6,33 @@ import {
     HiXMark,
 } from 'react-icons/hi2';
 import image1 from '../../../assets/loadtest1.jpg'
-import image2 from '../../../assets/loadtest2.jpg'
+import image2 from '../../../assets/Gallery/1.jpeg'
+import image3 from '../../../assets/Gallery/2.jpeg'
+import image4 from '../../../assets/Gallery/3.jpeg'
+import image5 from '../../../assets/Gallery/4.jpeg'
+import image6 from '../../../assets/Gallery/5.jpeg'
+import image7 from '../../../assets/Gallery/6.jpeg'
+import image8 from '../../../assets/Gallery/7.jpeg'
+import image9 from '../../../assets/Gallery/8.jpeg'
+import image10 from '../../../assets/Gallery/10.jpeg'
+import image11 from '../../../assets/Gallery/11.jpeg'
+import image12 from '../../../assets/Gallery/12.jpeg'
 
 const GallerySection = () => {
     const images = [
         `${image1}`,
-        'https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?q=90&w=1400',
-        'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?q=90&w=1400',
-        'https://images.unsplash.com/photo-1567789884554-0b844b597180?q=90&w=1400',
-        'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=90&w=1400',
-        'https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?q=90&w=1400',
+        `${image2}`,
+        `${image3}`,
+        `${image4}`,
+        `${image5}`,
+        `${image6}`,
+        `${image7}`,
+        `${image8}`,
+        `${image9}`,
+        `${image10}`,
+        `${image11}`,
+        `${image12}`,
+        
     ];
 
     const carouselRef = useRef(null);

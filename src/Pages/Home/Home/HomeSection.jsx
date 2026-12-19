@@ -71,12 +71,9 @@ I would like to know more about your services.`;
                             sequence={[
                                 'Welcome To LR LIFTING & SAFETY SOLUTIONS',
                                 1500,
-                                'Your Safety, Our Priority',
-                                1500,
+                                
                                 'Industrial & Marin Safety Experts',
                                 1500,
-                                'Reliable LIFTING & SAFETY SOLUTIONS',
-                                1500
                             ]}
                             wrapper="span"
                             speed={50}
@@ -99,7 +96,7 @@ I would like to know more about your services.`;
                         className="mx-auto mt-3 w-5/6 text-sm leading-relaxed text-white drop-shadow-[0_2px_5px_rgba(0,0,0,0.9)] md:w-2/3 md:text-2xl"
                     >
                         Your trusted partner for innovative safety solutions in lifting gear and heavy equipment.
-                        We prioritize accident prevention and workplace safety, offering reliable services to secure industrial operations.
+                        We prioritize accident prevention and workplace safety, offering reliable services to secure industrial and Marin operations.
                     </p>
 
                     {/* Action Buttons */}
